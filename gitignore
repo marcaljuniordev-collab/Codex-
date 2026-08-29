@@ -1,0 +1,22 @@
+# Artefatos de build do PyInstaller
+build/
+dist/
+*.spec
+
+# Cache e bytecode do Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+
+# Arquivos de IDEs/editores
+.vscode/
+.idea/
+
+# Sistema operacional
+Thumbs.db
+.DS_Store
